@@ -1,0 +1,13 @@
+measure,value,definition
+total_alerts,58395,"All rows in the file, missing-person alerts already removed"
+first_date,2023-10-23,Earliest alert date in the file
+last_date,2026-10-14,Latest alert date in the file
+names_cheonan,585,Recipient list names Cheonan or an area inside it
+reaches_cheonan,1191,names_cheonan plus alerts sent to the whole province
+heat,134,names_cheonan and disaster type is heat wave
+heat_with_shelter,1,"heat and the text contains 무더위쉼터 (cooling shelter), spaces ignored"
+pungse_2025_07_17,41,"Sent on 2025-07-17 to the province, Cheonan, Dongnam-gu or Pungse-myeon"
+pungse_2025_07_17_senders,11,Distinct issuing bodies in pungse_2025_07_17
+city_evacuation,28,"Issued by Cheonan, type is heavy rain, flood or landslide, text contains 대피 (evacuate)"
+city_evacuation_vague_timing,12,"city_evacuation and the text contains 유사시, 위험징후 or 위험상황"
+city_evacuation_named_place,4,"city_evacuation and the text names a river, town or township in Cheonan"
