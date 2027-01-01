@@ -1,5 +1,7 @@
 # Cheonan disaster alerts
 
+[![test](https://github.com/jxewonkim/cheonan-disaster-alerts/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/jxewonkim/cheonan-disaster-alerts/actions/workflows/test.yml)
+
 Counts of public disaster text messages sent to Cheonan, South Korea, and 320 LLM answers to eight alert scenarios.
 
 - The analysis behind a proposal for the 2026 Cheonan AI idea contest, by a team of three led by Jaewon Kim.

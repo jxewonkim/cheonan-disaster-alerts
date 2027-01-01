@@ -1,0 +1,24 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # setup-uv는 v10 같은 주 버전 태그가 없어 전체 버전을 적는다.
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          python-version: "3.12"
+          # 표준 라이브러리만 써서 캐시할 패키지가 없다.
+          enable-cache: false
+      - name: Run tests
+        run: uv run python -m unittest discover -s tests
